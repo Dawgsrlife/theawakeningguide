@@ -38,4 +38,4 @@ npm run preview
 
 ---
 
-© 2025 @disciplinedalex
+© 2025 [@alexsovereign](https://www.instagram.com/alexsovereign)

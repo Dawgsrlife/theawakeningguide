@@ -6,7 +6,7 @@ export default function ConsciousnessGuide() {
       style={{
         maxWidth: "800px",
         margin: "0 auto",
-        padding: "40px 20px",
+        padding: "0",
         fontFamily: "Georgia, serif",
         lineHeight: "1.8",
         color: "#1a1a1a",
@@ -22,7 +22,19 @@ export default function ConsciousnessGuide() {
           Hidden Truths & Paradigm Shifts for Conscious Living
         </p>
         <p style={{ fontSize: "14px", color: "#999", marginTop: "20px" }}>
-          By @disciplinedalex
+          By{" "}
+          <a
+            href="https://www.instagram.com/alexsovereign"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              color: "#d4af37",
+              textDecoration: "none",
+              fontWeight: "600",
+            }}
+          >
+            @alexsovereign
+          </a>
         </p>
       </div>
 
@@ -518,7 +530,20 @@ export default function ConsciousnessGuide() {
         }}
       >
         <p style={{ fontSize: "14px", color: "#999" }}>
-          © 2025 @disciplinedalex | For personal use and sharing
+          © 2025{" "}
+          <a
+            href="https://www.instagram.com/alexsovereign"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              color: "#d4af37",
+              textDecoration: "none",
+              fontWeight: "600",
+            }}
+          >
+            @alexsovereign
+          </a>{" "}
+          | For personal use and sharing
         </p>
         <p style={{ fontSize: "12px", color: "#ccc", marginTop: "10px" }}>
           This guide is offered freely. Share it with those ready to question

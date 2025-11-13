@@ -34,7 +34,14 @@ npm run preview
 - Fast development with Vite
 - Clean, readable typography
 - Responsive design
-- Zero external dependencies (beyond React)
+- Zero external dependencies (beyond React & React Router)
+- Premium guide-like styling with dark background and golden accents
+- **Easter Egg**: Visit `/noauthor` for a glitchy, redacted version 👀
+
+## Routes
+
+- `/` - Main guide with author attribution
+- `/noauthor` - Hidden version with glitchy redacted author (Easter egg!)
 
 ---
 
